@@ -15,3 +15,7 @@ Distinguish established standards from proposals and opinions. Avoid unsupported
 Ecosystem entries should include a project name, primary URL, category and a concise explanation of relevance. Maintainers may request evidence before accepting claims.
 
 Contributions are subject to the repository's MIT license. Be respectful and focus discussion on technical substance.
+
+## Maintainer
+
+[Daniel Manco](https://www.linkedin.com/in/danielmancoai/), founder of [Branchbase](https://branchbase.ai), maintains this independent repository. Please use GitHub issues and pull requests for project-related discussion and contributions.
