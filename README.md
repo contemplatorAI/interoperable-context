@@ -1,2 +1,50 @@
-# interoperable-context
-An open-source resource for interoperable AI context, exploring standards, architectures, tools, and implementations that enable knowledge, skills, and context to be shared across AI agents.
+# Interoperable Context
+
+An independent, open-source resource for portable AI context: standards, architectures, tools and practical implementations.
+
+## Why interoperable context?
+
+Agents become more useful when they understand the work, knowledge and constraints of their users. Changing agents should not require rebuilding all of that context. Interoperability allows users to choose different agents while retaining control over the information they deliberately share.
+
+This repository is inspired by the [Interoperable Context initiative](https://interoperable-context.org/), but is not affiliated with or endorsed by its working group.
+
+## Explore
+
+| Resource | Purpose |
+| --- | --- |
+| [Context taxonomy](architecture/taxonomy.md) | Classify the information agents use |
+| [Standards](standards/README.md) | Discover existing protocols and formats |
+| [Reference architecture](architecture/README.md) | Understand portable context systems |
+| [Ecosystem](ecosystem/README.md) | Explore projects and organizations |
+| [Examples](examples/README.md) | Apply the concepts in practice |
+| [Research](research/README.md) | Find primary resources and open questions |
+
+## Principles
+
+- User control: choose what is shared, with whom and for how long.
+- Portability: preserve meaning and provenance across tools.
+- Least privilege: disclose only context needed for a task.
+- Explicit consent: private histories and internal agent state are not portable by default.
+- Open interfaces: reuse existing standards before inventing new ones.
+- Accountability: track versions, sources, permissions and changes.
+
+## Context taxonomy
+
+Our proposed taxonomy distinguishes knowledge, skills, standards, memory, work state and artifacts. These categories are a discussion framework, not an official standard. See the [taxonomy](architecture/taxonomy.md) for definitions and examples.
+
+## Use cases
+
+- Engineering: reuse project instructions and architectural decisions across coding agents.
+- Marketing: share approved brand guidance and content workflows.
+- Product development: preserve requirements, tasks and decisions across assistants.
+- Personal productivity: selectively share preferences and documents without exporting private conversations.
+
+## Contributing
+
+Corrections, implementation examples and ecosystem entries are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Independence and license
+
+This community resource is maintained independently. Its maintainer is also the founder of Branchbase, which is listed transparently in the ecosystem directory. Inclusion is not endorsement.
+
+Released under the [MIT License](LICENSE).
