@@ -21,3 +21,9 @@
 Prefer primary specifications, reproducible experiments and documented implementations. Distinguish research findings from hypotheses. Record publication dates and versions when adding references.
 
 This is a starting bibliography; external links and current implementation claims require ongoing verification.
+
+## Working documents
+
+- [Open problems](open-problems.md)
+- [Evaluation plan](interoperability-evaluation.md)
+- [Changelog](changelog.md)
