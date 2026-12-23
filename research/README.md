@@ -27,3 +27,6 @@ This is a starting bibliography; external links and current implementation claim
 - [Open problems](open-problems.md)
 - [Evaluation plan](interoperability-evaluation.md)
 - [Changelog](changelog.md)
+
+- [Annotated bibliography](papers.md)
+- [Benchmarks](benchmarks.md)
