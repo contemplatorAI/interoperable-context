@@ -35,3 +35,5 @@ flowchart TD
 Stale context requires version checks; conflicting edits require reconciliation; prompt injection requires trust boundaries; unavailable services require graceful degradation. Never silently broaden access to compensate for missing information.
 
 See [taxonomy](taxonomy.md) for the context categories.
+
+Compare alternative [architecture patterns](patterns.md), including file-based, centralized, federated and hybrid systems.
