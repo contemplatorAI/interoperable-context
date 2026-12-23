@@ -8,6 +8,16 @@ Agents become more useful when they understand the work, knowledge and constrain
 
 This repository is inspired by the [Interoperable Context initiative](https://interoperable-context.org/), but is not affiliated with or endorsed by its working group.
 
+## Learn Interoperable Context
+
+New to interoperable context? Start with **Interoperable Context 101**, a free, beginner-friendly course on Branchbase.
+
+Learn about context portability, open standards, context management systems and how to make your AI context interoperable.
+
+**30 min · Beginner · Free**
+
+[Explore the free course](https://branchbase.ai/courses/8/interoperable-context-101)
+
 ## Explore
 
 | Resource | Purpose |
