@@ -48,3 +48,12 @@ Corrections, implementation examples and ecosystem entries are welcome. Read [CO
 This community resource is maintained independently. Its maintainer is also the founder of Branchbase, which is listed transparently in the ecosystem directory. Inclusion is not endorsement.
 
 Released under the [MIT License](LICENSE).
+
+## Further reading
+
+- [Standards comparison](standards/comparison.md)
+- [Architecture patterns](architecture/patterns.md)
+- [Ecosystem research categories](ecosystem/categories.md)
+- [Open research problems](research/open-problems.md)
+- [Interoperability evaluation plan](research/interoperability-evaluation.md)
+- [Research changelog](research/changelog.md)
