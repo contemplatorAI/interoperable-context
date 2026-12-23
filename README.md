@@ -57,3 +57,13 @@ Released under the [MIT License](LICENSE).
 - [Open research problems](research/open-problems.md)
 - [Interoperability evaluation plan](research/interoperability-evaluation.md)
 - [Research changelog](research/changelog.md)
+
+## Practical guides and research
+
+- [Glossary](GLOSSARY.md)
+- [Roadmap](ROADMAP.md)
+- [Portability checklist](guides/portability-checklist.md)
+- [Security and privacy](guides/security.md)
+- [Emerging proposals](standards/emerging.md)
+- [Ecosystem directory](ecosystem/directory.md)
+- [Research papers](research/papers.md) and [benchmarks](research/benchmarks.md)
