@@ -22,3 +22,10 @@ Private conversation history, hidden reasoning, proprietary system instructions 
 ## Open questions
 
 How should categories map across products? How should contradictory instructions be resolved? Which metadata must survive export? How can consent and deletion propagate to downstream copies?
+
+## Proposed extensions (v0.2)
+
+- **Identity and preferences:** explicitly shared roles and preferences, not private authentication credentials.
+- **Relationships:** links between entities, projects and people, subject to access and consent.
+
+These extend the six initial categories. Permissions, provenance, scope, consent and versions remain cross-cutting metadata. This proposal has not been academically validated.
