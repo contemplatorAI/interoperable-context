@@ -22,3 +22,7 @@ Use MCP for runtime access, AGENTS.md for repository guidance and skills for rep
 - What happens when a capability is unavailable?
 
 See [architecture](../architecture/README.md) for a conceptual integration model.
+
+## Additional standard
+
+[A2A](https://a2a-protocol.org/) addresses communication and delegation between agents. See the [comparison](comparison.md) for boundaries between standards and the [Agent Plugins specification](https://agent-plugins.org/specification) for plugin packaging.
