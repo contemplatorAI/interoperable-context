@@ -21,3 +21,5 @@ The [Interoperable Context initiative](https://interoperable-context.org/) ident
 **Disclosure:** The maintainer of this repository is the founder of Branchbase. Its inclusion is not an independent endorsement.
 
 For the initiative's supporter list, consult its official website. Contributions should follow the [editorial policy](../CONTRIBUTING.md).
+
+See [research categories](categories.md) for candidates awaiting individual verification.
