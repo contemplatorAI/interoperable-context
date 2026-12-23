@@ -30,3 +30,7 @@ This is a starting bibliography; external links and current implementation claim
 
 - [Annotated bibliography](papers.md)
 - [Benchmarks](benchmarks.md)
+
+## Educational resource
+
+[Interoperable Context 101 — Explore the free course](https://branchbase.ai/courses/8/interoperable-context-101) provides a beginner-friendly introduction to the concepts and research covered here.
