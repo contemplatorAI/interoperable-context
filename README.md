@@ -67,3 +67,9 @@ Released under the [MIT License](LICENSE).
 - [Emerging proposals](standards/emerging.md)
 - [Ecosystem directory](ecosystem/directory.md)
 - [Research papers](research/papers.md) and [benchmarks](research/benchmarks.md)
+
+## Maintainer
+
+Created and maintained by **[Daniel Manco](https://www.linkedin.com/in/danielmancoai/)**, founder of [Branchbase](https://branchbase.ai).
+
+This is an independent community resource, not an official publication of or affiliation with the Interoperable Context initiative. Contributions and independent perspectives are welcome.
