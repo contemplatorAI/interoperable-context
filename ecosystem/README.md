@@ -23,3 +23,5 @@ The [Interoperable Context initiative](https://interoperable-context.org/) ident
 For the initiative's supporter list, consult its official website. Contributions should follow the [editorial policy](../CONTRIBUTING.md).
 
 See [research categories](categories.md) for candidates awaiting individual verification.
+
+See the [initial directory](directory.md) for project links and verification status.
